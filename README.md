@@ -23,3 +23,34 @@ Computer Science student at the Technion.
     </td>
   </tr>
 </table>
+
+## More projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/AseelKurdy/multithreaded-web-server">Multithreaded Web Server</a></h3>
+      <p>An HTTP server in C that handles requests in parallel with a POSIX thread pool.</p>
+      <ul>
+        <li>Dedicated thread and priority for VIP requests</li>
+        <li>Five policies for handling overload</li>
+        <li>Synchronized with a mutex and condition variables</li>
+      </ul>
+      <p><code>C</code> <code>POSIX threads</code> <code>Linux</code></p>
+      <p><a href="https://github.com/AseelKurdy/multithreaded-web-server"><b>View project</b></a></p>
+      <sub>Operating Systems course project, Technion. Built with <a href="https://github.com/yaman23">Yaman</a> on a basic server supplied by the course.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/AseelKurdy/pirate-fleet-management">Pirate Fleet Management</a></h3>
+      <p>A C++ engine that manages ships, crews and treasure in logarithmic time.</p>
+      <ul>
+        <li>Hand-written AVL trees and linked lists</li>
+        <li>Battles update whole crews without looping over them</li>
+        <li>Checked with 80,000 random commands against a reference model</li>
+      </ul>
+      <p><code>C++</code> <code>AVL trees</code> <code>CMake</code></p>
+      <p><a href="https://github.com/AseelKurdy/pirate-fleet-management"><b>View project</b></a></p>
+      <sub>Data Structures course project, Technion. Built with <a href="https://github.com/yaman23">Yaman</a>.</sub>
+    </td>
+  </tr>
+</table>
